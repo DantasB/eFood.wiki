@@ -1,6 +1,4 @@
-# **EFOOD**
-
-## **Documento de Visão**
+# **Documento de Visão**
 
 **Histórico de Revisões**
 
