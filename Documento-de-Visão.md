@@ -1,6 +1,4 @@
-# **Documento de Visão**
-
-**Histórico de Revisões**
+# **Histórico de Revisões**
 
 | **Data** | **Versão** | **Descrição** | **Autor** |
 | --- | --- | --- | --- |
