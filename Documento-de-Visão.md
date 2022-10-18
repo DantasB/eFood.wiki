@@ -4,8 +4,8 @@
 | --- | --- | --- | --- |
 | 16/10/2022 | 1.0 | Primeira versão do documento | João Paulo Maués |
 | 17/10/2022 | 1.1 | Revisão do documento | Bruno Dantas |
-| 17/10/2022 | 1.2 | Revisão Final do documento | Rodrigo Palmeira |
-
+| 17/10/2022 | 1.2 | Remoção de riscos  | Rodrigo Palmeira |
+| 17/10/2022 | 1.3 | Adição de referências | Bruno Dantas, João Paulo Maués |
 
 # INTRODUÇÃO
 
@@ -29,6 +29,12 @@ Desenvolver algoritmos para escolher o melhor caminho para as entregas de comida
 - **Cliente** é quem realiza o pedido do alimento.
 
 - **Fornecedora** será aquela que irá realizar a entrega do alimento.
+
+## Referências
+
+- https://www.ifood.com.br/
+- https://www.ubereats.com/br
+
 
 # CONTEXTO DO NEGÓCIO
 
