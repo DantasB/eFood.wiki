@@ -66,10 +66,10 @@ A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar 
 
 | **Papel** | **Responsabilidades** |
 | --- | --- |
-| Cliente | - Avaliar a solução;- Fornecer informações sobre o processo de negócio. |
-| Product Owner | - Definir o escopo do sistema;- Representar o cliente no desenvolvimento do projeto;- Priorizar ou não as atividades em processo;- Auxiliar na definição da sprint. |
-| Scrum Master | - Guiar os desenvolvedores;- Remover impedimentos ao longo do desenvolvimento;- Fornecer status de atualização do projeto ao longo do desenvolvimento. |
-| Desenvolvedores | - Utilizar as ferramentas sugeridas e outras ferramentas a fim de gerar a melhor solução de Software;- Levantar os requisitos, escrever o Documento de Visão e participar das reuniões;- Implementar os requisitos propostos. |
+| Cliente | - Avaliar a solução;<br />- Fornecer informações sobre o processo de negócio. |
+| Product Owner | - Definir o escopo do sistema;<br />- Representar o cliente no desenvolvimento do projeto;<br />- Priorizar ou não as atividades em processo;<br />- Auxiliar na definição da sprint. |
+| Scrum Master | - Guiar os desenvolvedores;<br />- Remover impedimentos ao longo do desenvolvimento;<br />- Fornecer status de atualização do projeto ao longo do desenvolvimento. |
+| Desenvolvedores | - Utilizar as ferramentas sugeridas e outras ferramentas a fim de gerar a melhor solução de Software;<br />- Levantar os requisitos, escrever o Documento de Visão e participar das reuniões;<br />- Implementar os requisitos propostos. |
 
 
 ## Relação dos Stakeholders
