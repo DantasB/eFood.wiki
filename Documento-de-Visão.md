@@ -4,6 +4,8 @@
 | --- | --- | --- | --- |
 | 16/10/2022 | 1.0 | Primeira versão do documento | João Paulo Maués |
 | 17/10/2022 | 1.1 | Revisão do documento | Bruno Dantas |
+| 17/10/2022 | 1.2 | Revisão Final do documento | Rodrigo Palmeira |
+
 
 # INTRODUÇÃO
 
@@ -49,7 +51,7 @@ A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar 
 | --- | --- | --- | --- |
 | Acesso à localização do cliente via GPS | Pedir para o cliente digitar o local de entrega ou solicitar ao cliente permitir (no caso do uso por celular) que o software tenha acesso a esse dado | alta | grave |
 | Precisa-se do cardápio ou do pedido do cliente como string de entrada | Pedir ao cliente o acesso ao teclado ou ao dono do estabelecimento que disponibilize o cardápio | alta | médio |
-| Alternativas para a entrega | Diante do dado do estabelecimento sobre ter serviço próprio de entrega, o cliente pode escolher alternativamente que a entrega seja feita pelo entregador do próprio estabelecimento (caso haja essa opção). | baixa | leve |
+
 
 
 # STAKEHOLDERS DO PROJETO
