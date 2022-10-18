@@ -1,4 +1,4 @@
-# EFood
+# eFood
 
 ## Tema
 Automatização de um sistema de pedido de comida
