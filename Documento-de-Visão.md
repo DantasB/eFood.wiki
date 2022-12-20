@@ -6,12 +6,13 @@
 | 17/10/2022 | 1.1 | Revisão do documento | Bruno Dantas |
 | 17/10/2022 | 1.2 | Remoção de riscos  | Rodrigo Palmeira |
 | 17/10/2022 | 1.3 | Adição de referências | Bruno Dantas, João Paulo Maués |
+| 20/12/2022 | 2.0 | Revisão dos Requisitos| João Paulo Maués |
 
 # INTRODUÇÃO
 
 ## Objetivo
 
-O objetivo do software pode ser resumido a desempenhar o papel de um sistema cujo objetivo é permitir que os usuários consigam realizar seus pedidos de entrega de comida e que o pagamento seja efetuado por esta mesma plataforma.
+O objetivo do software pode ser resumido a desempenhar o papel de um sistema que permite os usuários realizar seus pedidos de entrega de comida por esta plataforma com serviço de entrega mais barato e de melhor qualidade.
 
 
 ## Escopo
@@ -89,15 +90,6 @@ A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar 
 - **\<Listagem de Alimentos\>** : A área de pedidos deve ser capaz de mostrar ao cliente toda a listagem de alimentos disponível para o pedido tal como qual a fornecedora está disponibilizando este produto.
 - **\<Acompanhamento do Pedido\>** : A área de pedidos deve ser capaz de mostrar ao cliente o status do seu último pedido caso ele tenha sido efetivado. No qual os estados serão (Realizado, Em produção, Em rota de entrega, Entregue).
 
-**\<Controle / Central de Pagamento\>**
-
-- **\<Validar o método de pagamento\>** : A central de pagamento deve ser capaz de verificar se o método de pagamento utilizado pelo cliente é capaz de pagar o valor do pedido ou não.
-- **\<Input de método de pagamento\>** : A central de pagamento deve ser capaz de receber o input do método de pagamento do cliente.
-
-**\<Controle / Central de Validação\>**
-
-- **\<Validar se o alimento existe\>** : A central de validação deve garantir que, antes do cliente realizar o pedido, este alimento requisitado exista no cardápio da fornecedora.
-- **\<Validar se a fornecedora entrega\>** : A central de validação deve garantir que, antes do cliente realizar o pedido, a fornecedora do alimento requisitado realize o processo de entrega.
 
 **\<Controle / Central da Fornecedora\>**
 
